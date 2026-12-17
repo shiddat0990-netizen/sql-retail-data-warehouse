@@ -1,0 +1,25 @@
+product_id,product_name,category,subcategory,unit_cost,list_price,launched_at
+101,Laptop Pro 14 ,ELECTRONICS,Laptops,608.31,950,2021-09-09
+102,Laptop Air 13 ,Electronics,Laptops,490.72,780,2022-06-13
+103,Gaming Laptop 16 ,Electronics,Laptops,1076.65,1450,2023-06-25
+104,Smartphone X ,Electronics,Phones,500.15,699,20220920
+105,Smartphone Lite ,Electronics,Phones,226.35,329,2022-10-24
+106,Smartphone Max ,Electronics,Phones,763.29,1099,2022-12-14
+107,Wireless Mouse ,ELECTRONICS,Accessories,15.72,25,2022-04-10
+108,Mechanical Keyboard ,Electronics,Accessories,61.63,89,2021-09-14
+109,USB-C Hub ,Electronics,Accessories,30.59,45,2023-01-21
+110,Noise Cancelling Headphones ,Electronics,Accessories,113.99,199,2022-06-21
+111,Power Bank 20000mAh ,Electronics,Accessories,27.12,39,2021-06-13
+112,Coffee Maker ,Home,Kitchen,75.13,120,2022-08-03
+113,Blender ,HOME,Kitchen,54.19,75,2023-02-27
+114,Air Fryer ,Home,Kitchen,88.75,140,2022-04-02
+115,Kettle ,Home,Kitchen,20.51,35,2021-01-04
+116,Office Chair ,Home,Furniture,138.14,230,2022-07-11
+117,Standing Desk ,Home,Furniture,282.07,420,2022-11-07
+118,Bookshelf ,Home,Furniture,69.52,110,2021-09-08
+119,Yoga Mat ,Sports,Fitness,18.17,30,2021-08-01
+120,Dumbbell Set ,SPORTS,Fitness,49.27,85,2023-05-25
+121,Resistance Bands ,Sports,Fitness,13.31,20,2021-03-31
+122,Camping Tent ,Sports,Outdoor,101.34,160,2022-09-18
+123,Hiking Backpack ,Sports,Outdoor,65.55,95,2022-04-12
+124,Water Bottle ,Sports,Outdoor,,18,2021-11-27
